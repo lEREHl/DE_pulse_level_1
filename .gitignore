@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env/
+.venv/
+env/
+venv/
+ENV/
+
+# Output data directory
+raw_data/
+
+# Local configuration files
+.env
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
